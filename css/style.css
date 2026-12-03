@@ -98,3 +98,7 @@ nav{position:sticky;top:0;z-index:999;background:rgba(12,12,14,.92);backdrop-fil
 /* TRADINGVIEW TICKER */
 .tv-ticker-wrap{border-bottom:1px solid var(--border);overflow:hidden;max-height:46px}
 .tradingview-widget-container{pointer-events:none}
+
+/* in-article text links */
+article p a,article li a,article td a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+article p a:hover,article li a:hover{color:var(--text)}

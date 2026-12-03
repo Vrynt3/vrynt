@@ -26,6 +26,17 @@
 .restart-btn{display:inline-block;margin-top:1.5rem;padding:.6rem 1.25rem;background:var(--bg-el);border:1px solid var(--border);border-radius:8px;color:var(--dim);font-size:.85rem;cursor:pointer;font-family:'Sora',sans-serif;transition:all .2s}
 .restart-btn:hover{border-color:var(--accent);color:var(--accent)}
 </style>
+<meta name="description" content="A short free quiz that looks at your savings, debt and goals and points you to the next money move that fits your situation.">
+<link rel="canonical" href="https://vrynt.co/start/">
+<meta property="og:site_name" content="Vrynt">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What Should I Do With My Money? — Free Quiz">
+<meta property="og:description" content="A short free quiz that looks at your savings, debt and goals and points you to the next money move that fits your situation.">
+<meta property="og:url" content="https://vrynt.co/start/">
+<meta property="og:image" content="https://vrynt.co/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head><body>
 <div class="progress-bar"></div><nav><a href="/" class="logo">vry<span>nt</span></a><button class="menu-toggle">☰</button><ul class="nav-links"><li><a href="/cars/">Car Buying</a></li><li><a href="/investing/">Investing</a></li><li><a href="/crypto/">Crypto</a></li><li><a href="/money/">Money Moves</a></li><li><a href="/tools/car-affordability-calculator/">Tools</a></li><li><a href="/about/">About</a></li></ul></nav>
 
@@ -129,7 +140,7 @@ function showResults(){
   if(answers[2]==='high')recs.push({tag:'Priority',title:'Should You Pay Off Debt or Invest?',desc:'High-interest debt usually wins. Here\'s the framework.',url:'/money/debt-vs-invest/'});
   if(answers[4]==='tight')recs.push({tag:'Foundation',title:'How to Create a Budget',desc:'Two simple methods that actually work.',url:'/money/budgeting-guide/'});
   if(answers[0]==='cars'){
-    recs.push({tag:'Car Buying',title:'How Dealerships Actually Make Money',desc:'Understand the business before you walk in.',url:'/cars/how-dealerships-make-money/'});
+    recs.push({tag:'Car Buying',title:'How Car Dealerships Make Money',desc:'Understand the business before you walk in.',url:'/cars/how-dealerships-make-money/'});
     recs.push({tag:'Car Buying',title:'Dealership vs Bank Financing',desc:'How to get the best rate by playing both sides.',url:'/cars/dealership-vs-bank-financing/'});
     recs.push({tag:'Tool',title:'Car Affordability Calculator',desc:'Run the real numbers before you buy.',url:'/tools/car-affordability-calculator/'});
   }
